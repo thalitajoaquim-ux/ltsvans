@@ -86,6 +86,10 @@ details[open] .seta{transform:rotate(90deg)}
 .fixo{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translate(-50%,120px);width:min(424px,calc(100% - 28px));padding:16px;border-radius:14px;text-align:center;font-weight:800;font-size:16px;color:var(--preto);text-decoration:none;background:linear-gradient(180deg,var(--ouro2),var(--ouro));box-shadow:0 12px 30px rgba(0,0,0,.6);transition:transform .25s ease;z-index:9}
 .fixo.ver{transform:translate(-50%,0)}
 .pg{padding-bottom:96px}
+.avaliar{margin-top:26px;padding:20px 16px;border-radius:16px;border:1px solid #3a3215;background:#121211;display:flex;flex-direction:column;gap:12px;scroll-margin-top:16px}
+.avaliar h2{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:26px;text-transform:uppercase;text-align:center;letter-spacing:.03em}
+.avaliar p{color:var(--suave);font-size:14.5px;text-align:center;margin-bottom:4px}
+.avaliar .btn.principal{min-height:60px;font-size:17px}
 footer{margin-top:28px;text-align:center;color:var(--suave);font-size:14px;line-height:1.7}
 footer .marcas{margin-top:12px;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:15px;letter-spacing:.12em;color:var(--prata);text-transform:uppercase}
 footer .linha{width:48px;height:2px;background:var(--ouro);margin:16px auto}
@@ -137,6 +141,19 @@ footer .linha{width:48px;height:2px;background:var(--ouro);margin:16px auto}
     <a class="todas" href="https://maps.app.goo.gl/GbCUrtfTgqS5H4i5A" target="_blank" rel="noopener">Ver todas no Google ›</a>
   </section>
 
+
+  <section id="avaliar" class="avaliar" aria-label="Avaliar a LTS Vans">
+    <h2>Já é cliente? Avalie a LTS</h2>
+    <p>Sua opinião ajuda outros donos de van a encontrar uma oficina de confiança. Leva menos de 1 minuto.</p>
+    <a class="btn principal" href="https://maps.app.goo.gl/GbCUrtfTgqS5H4i5A" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span>
+      <span>Avaliar no Google</span><span class="seta">›</span>
+    </a>
+    <a class="btn" href="https://www.facebook.com/profile.php?id=61558679038905&sk=reviews" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V10H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"/></svg></span>
+      <span>Avaliar no Facebook</span><span class="seta">›</span>
+    </a>
+  </section>
   <footer>
     <div class="linha"></div>
     🕗 Segunda a sexta, das 8h às 18h<br>
